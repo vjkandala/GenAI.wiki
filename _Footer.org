@@ -1,5 +1,11 @@
 AI - Machines can perform tasks that need human like intelligence.
 
+ML - ML is a subfield within AI, where machines learn from existing data to make future predictions or decisions.
+
+DL - DL is a further subfield within machine learning, which mimics human brain and neurons networks for object recognition, language translation, and more.
+
+
+
 
 
 
