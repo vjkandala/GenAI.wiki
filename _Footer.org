@@ -4,6 +4,19 @@ ML - ML is a subfield within AI, where machines learn from existing data to make
 
 DL - DL is a further subfield within machine learning, which mimics human brain and neurons networks for object recognition, language translation, and more.
 
+     It uses neural networks for object recognition, language translation, and more.
+
+     NLP, which stands for Natural Language Processing, is where machines can understand text or speech and that led to generative AI. ex : chatgpt
+
+![image](https://github.com/user-attachments/assets/2a43ea59-1cc2-4d2b-a2a6-485197ed0747) - Difference between ML & Gen AI
+
+
+     GPT - GPT stands for *Generative Pre-trained Transformer*, pre-trained because it is pre-trained with tons of books, articles and websites.
+     
+     Generative because it can generate new content from the content it is trained & transformer is just a name of the deep neural network these GPT 
+     models use.
+![image](https://github.com/user-attachments/assets/3bb19a74-8e5a-421c-a3fb-7d8de6c004ca)
+
 
 
 
