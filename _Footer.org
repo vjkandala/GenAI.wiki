@@ -19,7 +19,10 @@ DL - DL is a further subfield within machine learning, which mimics human brain 
 
 *Langchain *: Lang chain is a open source framework that simplifies the process of developing LLM powered applications & enables you to integrate and call any LLM which powers generative AI by simply using a class that represents that particular model.
 
-![image](https://github.com/user-attachments/assets/10814d7b-33dd-4c30-a740-080fcffe634a)
+![image](https://github.com/user-attachments/assets/10814d7b-33dd-4c30-a740-080fcffe634a) - Overview of Langchain
+
+![image](https://github.com/user-attachments/assets/753e19d4-4e6b-4e26-af61-28049fe7ba52) - In our Applications
+
 
 
 
