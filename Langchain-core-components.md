@@ -1,4 +1,4 @@
-LangChain consists of various components that work together to facilitate the development of applications utilizing language models. Here’s an overview of the different components:
+LangChain core consists of various components that work together to facilitate the development of applications utilizing language models. Here’s an overview of the different components:
 
 **1. Chains**
 Definition: Chains are sequences of operations that process input data and generate output.
